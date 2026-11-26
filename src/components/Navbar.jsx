@@ -45,22 +45,17 @@ const WHATSAPP_URL =
 const SOCIAL_LINKS = [
   {
     name: "Facebook",
-    url: "",
+    url: "https://www.facebook.com/share/1A1apbzSLG/",
     icon: FaFacebookF,
     color: "#1877F2",
   },
   {
     name: "Instagram",
-    url: "",
+    url: "https://www.instagram.com/crunchandcrisp2026?hvrq=cHJvMWEyYjZlMHpv",
     icon: FaInstagram,
     color: "#E4405F",
   },
-  {
-    name: "LinkedIn",
-    url: "",
-    icon: FaLinkedinIn,
-    color: "#0A66C2",
-  },
+ 
 ];
 
 /* ============================================

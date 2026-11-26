@@ -24,8 +24,8 @@ import {
 const WHATSAPP_NUMBER = "918983973799";
 
 // Replace these with verified company details.
-const COMPANY_ADDRESS = "";
-const COMPANY_EMAIL = "";
+const COMPANY_ADDRESS = "Vasant market, Canada Corner, Nashik, 42205";
+const COMPANY_EMAIL = "crunchanscrispllp@gmail.com";
 
 const EASE = [0.22, 1, 0.36, 1];
 
